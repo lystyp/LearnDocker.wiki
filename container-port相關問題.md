@@ -7,7 +7,7 @@ container ping不出去 :
 因為Docker Quickstart Terminal可以下linux指令，所以這時下ping應該是在docker-machine建出來的虛擬機跑的，
 所以總結問題出在docker-machine建出來的虛擬機有問題，看起來是公司內網的問題，改用手機網路就正常了
 ----------
-ping的出去之後local的port還是連不到container啊!!
+local的port還是連不到container!!
 原因還是跟docker-machine有關==
 因為我是建虛擬機，container是連到虛擬機的127.0.0.1，
 一台電腦可以用docker-machine建很多虛擬機，每一台的虛擬機的127.0.0.1都會用不同的IP讓電腦可以連，
