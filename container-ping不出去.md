@@ -1,6 +1,0 @@
-不只在contaoner裡面ping不出去，
-用Docker Quickstart Terminal也ping不出去，
-推測:
-雖然我是用windows的作業系統，
-因為Docker Quickstart Terminal可以下linux指令，所以這時下ping應該是在docker-machine建出來的虛擬機跑的，
-所以總結問題出在docker-machine建出來的虛擬機有問題，看起來是公司內網的問題，改用手機網路就正常了
