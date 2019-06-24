@@ -14,3 +14,10 @@ local的port還是連不到container!!
 怎麼查那個IP?
 https://forums.docker.com/t/cant-connect-to-container-on-localhost-with-port-mapping/52716/13
 If you’re using (Docker Toolbox), then any port you publish with (docker run -p) will be published on the Toolbox VM’s private IP address. Command (docker-machine ip) will tell you the correct IP address to use. It is frequently 192.168.99.100. Then you can browse to (192.168.99.100:8080) instead of (localhost:8080).
+
+------------------
+docker file 裡面的EXPOSE 8888沒有作用
+因為
+https://yeasy.gitbooks.io/docker_practice/image/dockerfile/expose.html
+EXPOSE 仅仅是声明容器打算使用什么端口而已，并不会自动在宿主进行端口映射。
+所以還是需要用-p 8888:8888
