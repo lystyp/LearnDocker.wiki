@@ -1,0 +1,16 @@
+1.
+volume是在docker主機底下分配一個空間給各個container共用存取資料，
+---
+docker volume ls
+可以列出主機底下所有的volume
+---
+docker volume inspect VOLUME_NAME
+可以列出volume的詳細資訊，包括路徑，
+但這個路徑是指主機內的路徑(linux)，
+我用windows所以是用docker machine建的虛擬機，
+要找實際上windows的路徑在哪，就先找虛擬機的路徑在哪吧~
+---
+docker-machine env
+可看虛擬機的詳細配置
+https://www.itread01.com/content/1546572317.html
+docker machine 詳細指令，但還是不知道怎麼進虛擬機
