@@ -13,4 +13,7 @@ docker volume inspect VOLUME_NAME
 docker-machine env
 可看虛擬機的詳細配置
 https://www.itread01.com/content/1546572317.html
-docker machine 詳細指令，但還是不知道怎麼進虛擬機
+docker machine 詳細指令
+---
+docker-machine ssh           Log into or run a command on a machine with SSH. 使用SSH登入或執行機器上的命令
+用這個指令就可以進docker 主機下指令了
