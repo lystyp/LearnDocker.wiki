@@ -17,3 +17,12 @@ docker machine 詳細指令
 ---
 docker-machine ssh           Log into or run a command on a machine with SSH. 使用SSH登入或執行機器上的命令
 用這個指令就可以進docker 主機下指令了
+---
+用docker run -v 來簡單建volume
+https://ithelp.ithome.com.tw/articles/10192397
+
+用DockerFile來建Volume
+並用
+docker run --volumes-from
+多個container 共享volume
+https://ithelp.ithome.com.tw/articles/10192703
