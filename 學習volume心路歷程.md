@@ -26,3 +26,12 @@ https://ithelp.ithome.com.tw/articles/10192397
 docker run --volumes-from
 多個container 共享volume
 https://ithelp.ithome.com.tw/articles/10192703
+
+-------------------------------------------------------------
+
+如果是用hyper-v跑怎麼辦?
+hyper-v是用docker desktop來跑docker虛擬機，而不是用docker machine，
+所以去右下角小圖示那邊打開docker desktop的dashboard，他的setting的resources有一個選項是可以分享電腦上的某個硬碟給docker用，
+然後我run container的時候指定volume的實體路徑就可以直接用windows底下的路徑
+像是
+docker run -it -v G:\Gitlab:/test ubuntu /bin/bash
