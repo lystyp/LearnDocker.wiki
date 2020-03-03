@@ -21,3 +21,10 @@ docker file 裡面的EXPOSE 8888沒有作用
 https://yeasy.gitbooks.io/docker_practice/image/dockerfile/expose.html
 EXPOSE 仅仅是声明容器打算使用什么端口而已，并不会自动在宿主进行端口映射。
 所以還是需要用-p 8888:8888
+
+--------------------------
+如果不是用docker toolbox來建虛擬機跑container，
+而是用hyper-V來跑，要怎麼去找hyper-V虛擬機的對應port呢?
+去cmd下ipconfig指令就會發現有一張虛擬的網卡才對(或是去windows的變更介面卡設定那邊)，
+那個就是hyperV虛擬機的ip，
+但我發現hyperV的網卡現在不見了，怎麼辦
